@@ -2,7 +2,7 @@
 
 **Strategic Systems Builder**
 
-I build AI-native software, practical apps and autonomous workflows I can test and recover. I’m interested in how a change is checked, what happens when it fails, and whether it holds up after a fresh reopen.
+I build software for problems I run into myself, from planning a family budget to reviewing changes an AI agent proposes overnight. I design the workflow, build it, and test what happens when it fails. Before I call it done, I verify that the result holds up in real use.
 
 ## How I Build
 
@@ -16,13 +16,6 @@ I build AI-native software, practical apps and autonomous workflows I can test a
 
 <table>
 <tr>
-<td width="40%" valign="top">
-<h3><img src="assets/btc-watch-icon.png" width="34" height="34" align="absmiddle" alt=""> BTC Watch Complication</h3>
-<p>Glance at a fictional BTC price on an Apple Watch face and tap through for the full USD amount.</p>
-<p><a href="https://github.com/SFeilden/btc-watch-complication">View repository</a></p>
-<p>The Release build and all 10 simulator tests passed, including a check that the complication read the exact quote and timestamp saved by the app.</p>
-<a href="assets/btc-watch.png"><img src="assets/btc-watch.png" width="175" alt="Apple Watch simulator showing BTC at 123.5 thousand fictional US dollars on Modular"></a>
-</td>
 <td width="60%" valign="top">
 <h3><img src="assets/odq-identifier.png" width="34" height="34" align="absmiddle" alt=""> Overnight Development Queue</h3>
 <p>Propose one edit, review it separately and resume with the original deadline and attempt count. Save and reopen the accepted edit or keep the last verified version.</p>
@@ -30,6 +23,13 @@ I build AI-native software, practical apps and autonomous workflows I can test a
 <p>All 14 tests passed with deterministic generator and reviewer fixtures. A separate scheduled pilot used a local model and independently reopened its retained edit.</p>
 <p><em>Annotated fixture output</em></p>
 <a href="assets/odq-fixture-trace.png"><img src="assets/odq-fixture-trace.png" width="408" alt="Annotated deterministic demo run showing two rejections, acceptance at simulated minute 46 and the three blocking checks"></a>
+</td>
+<td width="40%" valign="top">
+<h3><img src="assets/btc-watch-icon.png" width="34" height="34" align="absmiddle" alt=""> BTC Watch Complication</h3>
+<p>Glance at a fictional BTC price on an Apple Watch face and tap through for the full USD amount.</p>
+<p><a href="https://github.com/SFeilden/btc-watch-complication">View repository</a></p>
+<p>The Release build and all 10 simulator tests passed, including a check that the complication read the exact quote and timestamp saved by the app.</p>
+<a href="assets/btc-watch.png"><img src="assets/btc-watch.png" width="175" alt="Apple Watch simulator showing BTC at 123.5 thousand fictional US dollars on Modular"></a>
 </td>
 </tr>
 </table>
@@ -54,7 +54,7 @@ These workflows use fictional data in iOS Simulator. The app source is private.
 <tr>
 <td width="50%" valign="top">
 <h3><img src="assets/feilden-budget-icon.png" width="34" height="34" align="absmiddle" alt=""> Feilden Family Budget</h3>
-<p>Compare $100.01 in planned income with $250.00 allocated. The signed cash flow shows the $149.99 shortfall.</p>
+<p>Plan household income and expenses, track spending against the budget, and see whether the month is heading toward a surplus or shortfall.</p>
 <a href="assets/budget-planned-cash-flow.png"><img src="assets/budget-planned-cash-flow.png" width="235" alt="Feilden Family Budget simulator showing fictional planned income, planned budget and negative cash flow"></a>
 </td>
 <td width="50%" valign="top">
