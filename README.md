@@ -18,7 +18,7 @@ I build software for problems I run into myself, from planning a family budget t
 <tr>
 <td width="60%" valign="top">
 <h3><img src="assets/odq-identifier.png" width="34" height="34" align="absmiddle" alt=""> Overnight Development Queue</h3>
-<p>Propose one edit, review it separately and resume with the original deadline and attempt count. Save and reopen the accepted edit or keep the last verified version.</p>
+<p>Let an AI agent propose an overnight improvement without letting it overwrite the last verified version. Only changes that pass a separate review and a reopen check are kept.</p>
 <p><a href="https://github.com/SFeilden/overnight-development-queue-demo">View repository</a></p>
 <p>All 14 tests passed with deterministic generator and reviewer fixtures. A separate scheduled pilot used a local model and independently reopened its retained edit.</p>
 <p><em>Annotated fixture output</em></p>
