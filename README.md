@@ -47,8 +47,8 @@ These workflows use fictional data in iOS Simulator. The app source is private.
 </td>
 <td width="50%" valign="top">
 <h3><img src="assets/iron-forge-icon.png" width="34" height="34" align="absmiddle" alt=""> Iron Forge Workout</h3>
-<p>Review why two qualifying performances earned a 5 lb increase, then apply the 25.125 lb target to future workouts.</p>
-<a href="assets/iron-forge-progression.png"><img src="assets/iron-forge-progression.png" width="235" alt="Iron Forge simulator confirming the synthetic 25.125 pound target was saved for future workouts"></a>
+<p>Choose a scheduled strength workout from the Beast Iron Forge plan and see its working-set count before opening it.</p>
+<a href="assets/iron-forge-workout.png"><img src="assets/iron-forge-workout.png" width="235" alt="Iron Forge Workout tab showing the Beast Iron Forge plan and the first week’s three strength workouts"></a>
 </td>
 </tr>
 <tr>
