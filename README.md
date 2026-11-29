@@ -1,0 +1,66 @@
+# Stuart Feilden
+
+**Strategic Systems Builder**
+
+I build AI-native software, practical apps and autonomous workflows I can test and recover. I’m interested in how a change is checked, what happens when it fails, and whether it holds up after a fresh reopen.
+
+## How I Build
+
+**Collapse the people, not the disciplines.** Product defines the problem and the outcome. Design makes the workflow usable, including when things go wrong. Engineering makes it correct, durable and maintainable. I keep all three perspectives in view when I build with AI.
+
+**Design for Human Success, Not AI Output.** I build the smallest useful workflow and check whether someone can complete it. I move through four flexible phases and revisit earlier decisions when the evidence changes.
+
+<img src="assets/sdlc.png" width="850" alt="Discover, Design, Build &amp; Verify, and Deliver &amp; Learn. Return to earlier phases as evidence changes.">
+
+## Runnable demos
+
+<table>
+<tr>
+<td width="40%" valign="top">
+<h3><img src="assets/btc-watch-icon.png" width="34" height="34" align="absmiddle" alt=""> BTC Watch Complication</h3>
+<p>Glance at a fictional BTC price on an Apple Watch face and tap through for the full USD amount.</p>
+<p><a href="https://github.com/SFeilden/btc-watch-complication">View repository</a></p>
+<p>The Release build and all 10 simulator tests passed, including a check that the complication read the exact quote and timestamp saved by the app.</p>
+<a href="assets/btc-watch.png"><img src="assets/btc-watch.png" width="175" alt="Apple Watch simulator showing BTC at 123.5 thousand fictional US dollars on Modular"></a>
+</td>
+<td width="60%" valign="top">
+<h3><img src="assets/odq-identifier.png" width="34" height="34" align="absmiddle" alt=""> Overnight Development Queue</h3>
+<p>Propose one edit, review it separately and resume with the original deadline and attempt count. Save and reopen the accepted edit or keep the last verified version.</p>
+<p><a href="https://github.com/SFeilden/overnight-development-queue-demo">View repository</a></p>
+<p>All 14 tests passed with deterministic generator and reviewer fixtures. A separate scheduled pilot used a local model and independently reopened its retained edit.</p>
+<p><em>Annotated fixture output</em></p>
+<a href="assets/odq-fixture-trace.png"><img src="assets/odq-fixture-trace.png" width="408" alt="Annotated deterministic demo run showing two rejections, acceptance at simulated minute 46 and the three blocking checks"></a>
+</td>
+</tr>
+</table>
+
+## Personal apps
+
+These workflows use fictional data in iOS Simulator. The app source is private.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><img src="assets/unholy-grind-icon.png" width="34" height="34" align="absmiddle" alt=""> The Unholy Grind</h3>
+<p>Open Paper Quay Coffee from the shared queue, favorite it and mark it visited. The visit clears it from the queue.</p>
+<a href="assets/grind-queue-to-visited.png"><img src="assets/grind-queue-to-visited.png" width="235" alt="The Unholy Grind simulator showing the fictional café marked as visited and favorited"></a>
+</td>
+<td width="50%" valign="top">
+<h3><img src="assets/iron-forge-icon.png" width="34" height="34" align="absmiddle" alt=""> Iron Forge Workout</h3>
+<p>Review why two qualifying performances earned a 5 lb increase, then apply the 25.125 lb target to future workouts.</p>
+<a href="assets/iron-forge-progression.png"><img src="assets/iron-forge-progression.png" width="235" alt="Iron Forge simulator confirming the synthetic 25.125 pound target was saved for future workouts"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><img src="assets/feilden-budget-icon.png" width="34" height="34" align="absmiddle" alt=""> Feilden Family Budget</h3>
+<p>Compare $100.01 in planned income with $250.00 allocated. The signed cash flow shows the $149.99 shortfall.</p>
+<a href="assets/budget-planned-cash-flow.png"><img src="assets/budget-planned-cash-flow.png" width="235" alt="Feilden Family Budget simulator showing fictional planned income, planned budget and negative cash flow"></a>
+</td>
+<td width="50%" valign="top">
+<h3><img src="assets/cadence-icon.png" width="34" height="34" align="absmiddle" alt=""> Cadence Personal Tracker</h3>
+<p>Log “Read a chapter” for today and review the completed day alongside the rest of the week.</p>
+<a href="assets/cadence-week.png"><img src="assets/cadence-week.png" width="235" alt="Cadence simulator showing the seven-day report for the fictional Read a chapter habit"></a>
+</td>
+</tr>
+</table>
