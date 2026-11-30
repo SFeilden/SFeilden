@@ -12,6 +12,19 @@ I build software for problems I run into myself, from planning a family budget t
 
 <img src="assets/sdlc.png" width="850" alt="Discover, Design, Build &amp; Verify, and Deliver &amp; Learn. Return to earlier phases as evidence changes.">
 
+## Commercial Systems
+
+<h3><img src="assets/promptivity-logo.png" width="34" height="34" align="absmiddle" alt=""> Promptivity | AI-Native Website Management</h3>
+
+I manage Promptivity’s live commercial website, which connects visitors to practical AI guidance, the Shop, and editorial content. I coordinate AI agents across implementation and review, approve what goes live, and verify the visitor experience after release.
+
+The Buildings expansion went through preview checks, release approval, deployment, and live verification. The checks covered mobile layouts, existing links and bookmarks, and reopening the site offline.
+
+[Visit Promptivity](https://www.promptivity.ai/)
+
+<p><a href="https://www.promptivity.ai/"><img src="assets/promptivity-live-homepage.jpg" width="760" alt="Live Promptivity homepage with links to AI Advisor, Shop, AI Essays, and Buildings"></a></p>
+<p><img src="assets/promptivity-release-workflow.png" width="850" alt="Buildings expansion release workflow. Develop pages, validate in preview, obtain owner approval, confirm the deployed revision, and verify live routes and offline reopening."></p>
+
 ## Runnable demos
 
 <table>
@@ -33,19 +46,6 @@ I build software for problems I run into myself, from planning a family budget t
 </td>
 </tr>
 </table>
-
-## Commercial Systems
-
-<h3><img src="assets/promptivity-logo.png" width="34" height="34" align="absmiddle" alt=""> Promptivity | AI-Native Website Management</h3>
-
-I manage Promptivity’s live commercial website, which connects visitors to practical AI guidance, the Shop, and editorial content. I coordinate AI agents across implementation and review, approve what goes live, and verify the visitor experience after release.
-
-The Buildings expansion went through preview checks, release approval, deployment, and live verification. The checks covered mobile layouts, existing links and bookmarks, and reopening the site offline.
-
-[Visit Promptivity](https://www.promptivity.ai/)
-
-<p><a href="https://www.promptivity.ai/"><img src="assets/promptivity-live-homepage.jpg" width="760" alt="Live Promptivity homepage with links to AI Advisor, Shop, AI Essays, and Buildings"></a></p>
-<p><img src="assets/promptivity-release-workflow.png" width="850" alt="Buildings expansion release workflow. Develop pages, validate in preview, obtain owner approval, confirm the deployed revision, and verify live routes and offline reopening."></p>
 
 ## Personal apps
 
