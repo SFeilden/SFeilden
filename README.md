@@ -29,6 +29,15 @@ The Buildings expansion went through preview checks, release approval, deploymen
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<h3>AI Usage</h3>
+<p>How much of this week’s AI allowance is left? See the answer in the Mac menu bar and desktop widgets. Track Codex, Gemini, Grok or Claude Code, or connect another weekly quota source.</p>
+<p><a href="https://github.com/SFeilden/ai-usage">View repository</a> · <a href="https://github.com/SFeilden/ai-usage#install-with-an-ai-assistant">Install with an AI assistant</a> · Apple Silicon, macOS 26+ · MIT</p>
+<a href="https://github.com/SFeilden/ai-usage"><img src="https://raw.githubusercontent.com/SFeilden/ai-usage/main/docs/preview.png" width="586" alt="AI Usage preview with fictional quotas and three usage paces"></a>
+<p><em>SwiftUI preview with fictional data</em></p>
+</td>
+</tr>
+<tr>
 <td width="60%" valign="top">
 <h3><img src="assets/odq-identifier.png" width="34" height="34" align="absmiddle" alt=""> Overnight Development Queue</h3>
 <p>Let an AI agent propose an overnight improvement without letting it overwrite the last verified version. Only changes that pass a separate review and a reopen check are kept.</p>
