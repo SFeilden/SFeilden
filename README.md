@@ -25,6 +25,16 @@ The Buildings expansion went through preview checks, release approval, deploymen
 <p><a href="https://www.promptivity.ai/"><img src="assets/promptivity-live-homepage.jpg" width="760" alt="Live Promptivity homepage with links to AI Advisor, Shop, AI Essays, and Buildings"></a></p>
 <p><img src="assets/promptivity-release-workflow.png" width="850" alt="Buildings expansion release workflow. Develop pages, validate in preview, obtain owner approval, confirm the deployed revision, and verify live routes and offline reopening."></p>
 
+## Scientific Discovery
+
+I’m investigating whether an individual equipped with AI agents, public scientific datasets and consumer computing equipment can make independently verifiable contributions to science.
+
+My current interests include astronomy, observational data analysis, reproducibility and the limitations of AI-assisted research.
+
+I approach these experiments much as I approach engineering. Define the question, establish acceptance criteria, test the method, investigate failures and preserve enough evidence for someone else to check the result.
+
+[Explore the research at Promptivity Science](https://www.promptivity.ai/science/)
+
 ## Runnable demos
 
 <table>
